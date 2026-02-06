@@ -1,25 +1,25 @@
 # Базы данных SQLite
 *.db
+*.db-journal
 *.sqlite
 *.sqlite3
 
-# Python cache
+# Python
 __pycache__/
 *.py[cod]
 *$py.class
 *.so
-
-# Virtual environments
-venv/
-env/
-ENV/
+.Python
+*.egg-info/
+dist/
+build/
 
 # IDE
 .vscode/
 .idea/
 *.swp
 *.swo
+*~
 
-# OS
+# macOS
 .DS_Store
-Thumbs.db
