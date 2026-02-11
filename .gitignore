@@ -4,22 +4,17 @@
 *.sqlite
 *.sqlite3
 
+# Экспорт CSV
+library_export_*.csv
+
 # Python
 __pycache__/
 *.py[cod]
 *$py.class
-*.so
-.Python
-*.egg-info/
-dist/
-build/
 
 # IDE
 .vscode/
 .idea/
-*.swp
-*.swo
-*~
 
 # macOS
 .DS_Store
